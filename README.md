@@ -1,3 +1,12 @@
+## 🎓 Education
+
+- **M.Sc. in International Information Systems**  
+  Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Germany 🇩🇪  
+  October 2026 – Present
+
+- **B.Tech. in Information Technology**  
+  Dharmsinh Desai University (DDU), India 🇮🇳  
+  September 2022 – May 2026
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kashyap-bhesdadia-65b7ab277/)  [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/kashyap1710) 
